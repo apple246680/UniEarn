@@ -1,0 +1,38 @@
+# Node / admin-web
+node_modules/
+admin-web/dist/
+admin-web/.vite/
+admin-web/.tsbuild-node/
+admin-web/tsconfig.node.tsbuildinfo
+admin-web/tsconfig.tsbuildinfo
+
+# Flutter
+FlutterProject/UniEarn/.dart_tool/
+FlutterProject/UniEarn/.flutter-plugins
+FlutterProject/UniEarn/.flutter-plugins-dependencies
+FlutterProject/UniEarn/build/
+FlutterProject/UniEarn/.idea/
+FlutterProject/UniEarn/ios/Pods/
+FlutterProject/UniEarn/ios/.symlinks/
+FlutterProject/UniEarn/android/.gradle/
+FlutterProject/UniEarn/android/local.properties
+FlutterProject/UniEarn/android/app/release/
+FlutterProject/UniEarn/android/app/debug/
+FlutterProject/UniEarn/android/app/profile/
+
+# OMC / Claude / local state
+.omc/
+.claude/
+**/.omc/
+**/.claude/
+
+# Nested demo repo (separate remote)
+UIUX/demos/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.iml
