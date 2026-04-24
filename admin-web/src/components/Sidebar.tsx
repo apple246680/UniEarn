@@ -6,6 +6,7 @@ const items = [
   { to: '/verifications', label: '身份審核', icon: 'badge' },
   { to: '/users', label: '用戶管理', icon: 'group' },
   { to: '/tasks', label: '任務管理', icon: 'assignment' },
+  { to: '/ratings', label: '評價管理', icon: 'reviews' },
   { to: '/transactions', label: '交易紀錄', icon: 'receipt_long' },
   { to: '/withdraws', label: '出金審核', icon: 'upload' },
   { to: '/reports', label: '客服單', icon: 'support_agent' },

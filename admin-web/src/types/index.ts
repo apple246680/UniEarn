@@ -120,3 +120,15 @@ export interface AdminUser {
   name: string;
   role: 'superadmin' | 'operator';
 }
+
+export interface Rating {
+  id: string;
+  taskId: string;
+  fromUserId: string;
+  toUserId: string;
+  score: number; // 1-5
+  comment?: string;
+  tags: string[];
+  createdAt: string;
+  flagged?: boolean;
+}

@@ -10,6 +10,7 @@ import Withdraws from './pages/Withdraws';
 import Reports from './pages/Reports';
 import Settings from './pages/Settings';
 import Verifications from './pages/Verifications';
+import Ratings from './pages/Ratings';
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/verifications" element={<Verifications />} />
           <Route path="/users" element={<Users />} />
           <Route path="/tasks" element={<Tasks />} />
+          <Route path="/ratings" element={<Ratings />} />
           <Route path="/transactions" element={<Transactions />} />
           <Route path="/withdraws" element={<Withdraws />} />
           <Route path="/reports" element={<Reports />} />
